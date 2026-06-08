@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Small Businesses NYC | Helping Entrepreneurs Grow</title>
+
+<meta name="description" content="Small Businesses NYC helps entrepreneurs and business owners grow through networking, education, mentorship, funding resources, and business support.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+line-height:1.6;
+color:#333;
+background:#fff;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+header{
+background:#0B1F3A;
+padding:15px 0;
+position:sticky;
+top:0;
+z-index:999;
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+.btn{
+background:#F4B400;
+color:#000;
+padding:12px 25px;
+border-radius:5px;
+text-decoration:none;
+font-weight:600;
+display:inline-block;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+background:
+linear-gradient(rgba(11,31,58,.85),rgba(11,31,58,.85)),
+url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero h1{
+font-size:60px;
+line-height:1.2;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+margin-bottom:30px;
+}
+
+section{
+padding:90px 0;
+}
+
+.section-title{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+color:#0B1F3A;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#0B1F3A;
+}
+
+.stats{
+background:#f5f7fa;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+text-align:center;
+}
+
+.stats h2{
+font-size:50px;
+color:#0B1F3A;
+}
+
+.about{
+background:#fafafa;
+text-align:center;
+}
+
+.about p{
+max-width:900px;
+margin:auto;
+font-size:18px;
+}
+
+.testimonial{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+display:none;
+text-align:center;
+}
+
+.testimonial.active{
+display:block;
+}
+
+.stars{
+font-size:24px;
+color:#F4B400;
+margin-bottom:10px;
+}
+
+.faq-item{
+margin-bottom:15px;
+}
+
+.faq-question{
+width:100%;
+padding:18px;
+border:none;
+background:#0B1F3A;
+color:white;
+cursor:pointer;
+font-size:16px;
+text-align:left;
+}
+
+.faq-answer{
+display:none;
+padding:20px;
+background:#f5f5f5;
+}
+
+.contact{
+background:#f5f7fa;
+}
+
+form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,
+textarea{
+padding:15px;
+border:1px solid #ddd;
+border-radius:5px;
+}
+
+button{
+border:none;
+cursor:pointer;
+}
+
+.contact-info{
+text-align:center;
+margin-top:40px;
+}
+
+footer{
+background:#0B1F3A;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.fade{
+opacity:0;
+transform:translateY(30px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+nav ul{
+display:none;
+}
+
+.stats-grid{
+grid-template-columns:1fr 1fr;
+}
+
+.section-title{
+font-size:32px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav">
+<div class="logo">Small Businesses NYC</div>
+
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<a href="#contact" class="btn">Join Today</a>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+
+<h1>Empowering Small Businesses Across New York</h1>
+
+<p>
+Get access to networking opportunities, business resources,
+mentorship programs, funding guidance and professional support
+to help your business thrive.
+</p>
+
+<a href="#contact" class="btn">Get Started</a>
+
+</div>
+</section>
+
+<section class="stats fade">
+
+<div class="container">
+
+<div class="stats-grid">
+
+<div>
+<h2>8K+</h2>
+<p>Community Members</p>
+</div>
+
+<div>
+<h2>500+</h2>
+<p>Businesses Supported</p>
+</div>
+
+<div>
+<h2>100+</h2>
+<p>Events Hosted</p>
+</div>
+
+<div>
+<h2>10+</h2>
+<p>Years Impact</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="about fade">
+
+<div class="container">
+
+<h2 class="section-title">Who We Are</h2>
+
+<p>
+Small Businesses NYC is dedicated to helping entrepreneurs,
+startups, freelancers and local business owners succeed through
+education, networking, mentorship and business growth resources.
+</p>
+
+</div>
+
+</section>
+
+<section id="services" class="fade">
+
+<div class="container">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Business Development</h3>
+<p>Guidance and support for startups and growing businesses.</p>
+</div>
+
+<div class="card">
+<h3>Networking Events</h3>
+<p>Meet entrepreneurs, investors and business leaders.</p>
+</div>
+
+<div class="card">
+<h3>Marketing Support</h3>
+<p>Learn how to attract customers and increase visibility.</p>
+</div>
+
+<div class="card">
+<h3>Funding Resources</h3>
+<p>Access grants, funding opportunities and business loans.</p>
+</div>
+
+<div class="card">
+<h3>Workshops & Training</h3>
+<p>Business education designed for modern entrepreneurs.</p>
+</div>
+
+<div class="card">
+<h3>Community Support</h3>
+<p>Connect with a network of business owners and experts.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="reviews" class="fade">
+
+<div class="container">
+
+<h2 class="section-title">Success Stories</h2>
+
+<div class="testimonial active">
+<div class="stars">★★★★★</div>
+<p>
+Joining this community helped me connect with partners and
+grow my customer base significantly.
+</p>
+<h4>- Sarah M.</h4>
+</div>
+
+<div class="testimonial">
+<div class="stars">★★★★★</div>
+<p>
+The networking opportunities and workshops were extremely valuable.
+</p>
+<h4>- James R.</h4>
+</div>
+
+<div class="testimonial">
+<div class="stars">★★★★★</div>
+<p>
+An excellent resource for entrepreneurs looking to scale.
+</p>
+<h4>- Lisa T.</h4>
+</div>
+
+</div>
+
+</section>
+
+<section id="faq" class="fade">
+
+<div class="container">
+
+<h2 class="section-title">Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<button class="faq-question">Who can join?</button>
+<div class="faq-answer">
+Anyone interested in starting or growing a business can join.
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Do you offer business consulting?</button>
+<div class="faq-answer">
+Yes. We provide guidance, mentorship and business support.
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">How do I attend events?</button>
+<div class="faq-answer">
+Contact us to learn about upcoming networking opportunities.
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact fade">
+
+<div class="container">
+
+<h2 class="section-title">Contact Us</h2>
+
+<form id="contactForm">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<textarea rows="5" placeholder="Tell us about your business"></textarea>
+
+<button type="submit" class="btn">
+Send Message
+</button>
+
+</form>
+
+<div class="contact-info">
+
+<h3>Small Businesses NYC</h3>
+
+<p>📍 3 W 51st St, New York, NY 10019, United States</p>
+
+<p>📞 +1 973-879-9268</p>
+
+<p>🌎 Supporting Entrepreneurs Across New York</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Small Businesses NYC. All Rights Reserved.
+</p>
+
+</footer>
+
+<script>
+
+// FAQ
+
+document.querySelectorAll('.faq-question').forEach(btn=>{
+btn.addEventListener('click',()=>{
+
+const answer=btn.nextElementSibling;
+
+answer.style.display=
+answer.style.display==="block"
+? "none"
+: "block";
+
+});
+});
+
+// Testimonials
+
+const testimonials=document.querySelectorAll('.testimonial');
+
+let current=0;
+
+setInterval(()=>{
+
+testimonials[current].classList.remove('active');
+
+current=(current+1)%testimonials.length;
+
+testimonials[current].classList.add('active');
+
+},4000);
+
+// Contact Form
+
+document.getElementById('contactForm')
+.addEventListener('submit',function(e){
+
+e.preventDefault();
+
+alert("Thank you for contacting Small Businesses NYC!");
+
+this.reset();
+
+});
+
+// Fade Animation
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add('show');
+
+}
+
+});
+
+});
+
+document.querySelectorAll('.fade').forEach(el=>{
+observer.observe(el);
+});
+
+</script>
+
+</body>
+</html>
